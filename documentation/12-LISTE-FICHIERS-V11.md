@@ -1,0 +1,43 @@
+# Liste des fichiers V11
+
+Les répertoires compilés `dist/` et `dist-pages/` ont été reconstruits.
+
+- Modification · `ACCES-DEMONSTRATION.md`
+- Retrait · `OUVRIR_DEMO_V10.bat`
+- Ajout · `OUVRIR_DEMO_V11.bat`
+- Retrait · `OUVRIR_TANTSAHA_V10.bat`
+- Ajout · `OUVRIR_TANTSAHA_V11.bat`
+- Modification · `PUBLICATION-GITHUB.md`
+- Modification · `Publier-GitHub.ps1`
+- Modification · `README.md`
+- Ajout · `documentation/11-PILOTAGE-PARAMETRES-RECETTE.md`
+- Modification · `index.html`
+- Modification · `package-lock.json`
+- Modification · `package.json`
+- Ajout · `public/assets/brands/LICENSE.txt`
+- Ajout · `public/assets/brands/facebook.svg`
+- Ajout · `public/assets/brands/instagram.svg`
+- Ajout · `public/assets/brands/linkedin.svg`
+- Ajout · `public/assets/brands/tiktok.svg`
+- Ajout · `public/assets/brands/whatsapp.svg`
+- Ajout · `public/assets/brands/youtube.svg`
+- Ajout · `public/assets/images/tomato-180.png`
+- Ajout · `public/assets/images/tomato-32.png`
+- Ajout · `public/assets/images/tomato.ico`
+- Ajout · `public/workspace-public.json`
+- Modification · `services/api-v03/public-config.cjs`
+- Modification · `services/api-v03/sauvegarder.cjs`
+- Modification · `services/api-v03/server.cjs`
+- Ajout · `services/api-v03/workspace-settings.cjs`
+- Modification · `src/business.tsx`
+- Ajout · `src/dashboard-summary.tsx`
+- Modification · `src/main.tsx`
+- Modification · `src/operations.tsx`
+- Modification · `src/produits08j.tsx`
+- Ajout · `src/reports.tsx`
+- Ajout · `src/workspace-context.tsx`
+- Ajout · `src/workspace.css`
+- Ajout · `src/workspace.tsx`
+- Modification · `tests/browser.cjs`
+- Ajout · `tests/workspace.py`
+- Ajout · `documentation/12-LISTE-FICHIERS-V11.md`

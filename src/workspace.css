@@ -1,0 +1,55 @@
+.tm-workspace { display:grid; gap:16px; }
+.tm-tabs { display:flex; flex-wrap:wrap; gap:7px; }
+.tm-workspace .tm-tabs button[aria-pressed="true"] { background:#18583d; color:#fff; }
+.tm-workspace .business-form { grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); align-items:end; }
+.tm-workspace .business-form h2,.tm-workspace .business-form p,.tm-workspace .business-form .business-actions { grid-column:1/-1; }
+.tm-workspace textarea { width:100%; min-height:100px; border:1px solid #cbded0; border-radius:9px; padding:9px; }
+.tm-workspace label,.tm-register label { display:grid; gap:5px; min-width:0; }
+.tm-register { margin-block:12px; }
+.tm-register summary { font-weight:700; cursor:pointer; min-height:44px; }
+.tm-register input,.tm-register select { min-width:0; max-width:100%; }
+.tm-register .business-actions { align-items:end; }
+.tm-print-dialog { width:min(94%,1000px); max-height:92vh; border:0; padding:16px; border-radius:14px; color:#172e25; }
+.tm-print-dialog::backdrop { background:#0c241bbb; }
+.tm-paper { margin:12px 0; background:#fff; color:#172e25; }
+.tm-paper header { display:flex; gap:15px; align-items:center; padding:8px 0; border-bottom:1px solid #24543b; }
+.tm-paper header img { width:54px; height:54px; object-fit:contain; }
+.tm-paper header p,.tm-paper footer { margin:6px 0; font-size:12px; }
+.tm-paper footer { padding-top:8px; border-top:1px solid #24543b; }
+.tm-report-controls { display:flex; flex-wrap:wrap; gap:8px; }
+.tm-legal article { scroll-margin-top:110px; }
+.tm-legal article p { white-space:pre-wrap; overflow-wrap:anywhere; }
+.tm-legal nav ol { columns:2; padding-left:24px; }
+.tm-legal nav a { display:inline-block; padding:5px; }
+.tm-kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr)); gap:10px; }
+.tm-kpis article { border-top:3px solid var(--workspace-accent,#18583d); }
+.tm-kpis strong { display:block; font-size:1.45rem; }
+.tm-dashboard-links { display:flex; gap:8px; flex-wrap:wrap; margin:12px 0; }
+[data-tm-theme="sombre"] .ops-main,[data-tm-theme="sombre"] .tm-workspace { color-scheme:dark; background:#142c23; color:#f4faf5; }
+[data-tm-theme="sombre"] .ops-main h1,[data-tm-theme="sombre"] .ops-main h2,[data-tm-theme="sombre"] .tm-workspace h1,[data-tm-theme="sombre"] .tm-workspace h2 { color:#f4faf5; }
+[data-tm-theme="sombre"] .ops-main .business-card,[data-tm-theme="sombre"] .tm-workspace .business-card,
+[data-tm-theme="sombre"] .ops-main article,[data-tm-theme="sombre"] .ops-main form,[data-tm-theme="sombre"] .ops-main .ops-table { background:#203a30; color:#f4faf5; }
+[data-tm-theme="sombre"] .ops-main strong,[data-tm-theme="sombre"] .ops-cards span { color:#c8f4d4; }
+[data-tm-theme="sombre"] .ops-main th,[data-tm-theme="sombre"] .ops-main td { background:#203a30; color:#f4faf5; }
+@media (max-width:600px) { .tm-legal nav ol { columns:1; } }
+@page tm-a4 { size:A4 portrait; margin:14mm; @bottom-right { content: "Page " counter(page) " / " counter(pages); } }
+@page tm-a4-wide { size:A4 landscape; margin:12mm; @bottom-right { content: "Page " counter(page) " / " counter(pages); } }
+@media print {
+  body:has(.tm-print-dialog[open]) > :not(.tm-print-dialog) { display:none !important; }
+  .tm-print-dialog[open] { position:static; width:auto; max-width:none; max-height:none; overflow:visible; margin:0; padding:0; border:0; page:tm-a4; }
+  .tm-print-dialog.tm-landscape { page:tm-a4-wide; }
+  .tm-print-dialog::backdrop,.tm-report-controls { display:none !important; }
+  .tm-paper { font-size:10pt; }
+  .tm-paper thead { display:table-header-group; }
+  .tm-paper tr { break-inside:avoid; }
+  .tm-paper .business-table { overflow:visible; }
+}
+.contact-section .social-pill.tm-brand { color: #243b35; background:#fff; }
+.contact-section .social-pill.tm-brand span { width:22px;height:22px;mask-position:center;mask-repeat:no-repeat;mask-size:contain;background:currentColor; }
+.contact-section .social-pill.tm-brand.facebook { color:#0866ff; }
+.contact-section .social-pill.tm-brand.whatsapp { color:#128c4b; }
+.contact-section .social-pill.tm-brand.youtube { color:#ff0033; }
+.contact-section .social-pill.tm-brand.linkedin { color:#0a66c2; }
+.contact-section .social-pill.tm-brand.instagram span { background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5); }
+.contact-section .social-pill.tm-brand.tiktok span { background:linear-gradient(90deg,#25f4ee 0 17%,#121212 17% 83%,#fe2c55 83%); }
+.contact-section .social-pill.tm-brand:hover { background:#f2f8f3; transform:translateY(-2px); }

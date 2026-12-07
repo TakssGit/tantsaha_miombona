@@ -1,0 +1,20 @@
+.business-page { display: grid; gap: 16px; }
+.business-heading, .business-actions, .business-order header { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.business-heading, .business-order header { justify-content: space-between; }
+.business-heading h1, .business-order h3 { margin: 0; }
+.business-card { min-width: 0; padding: clamp(13px, 2.5vw, 25px); border: 1px solid #dbe7dd; border-radius: 15px; background: white; overflow-wrap: anywhere; }
+.business-page .business-card h2 { font-size: 1.3rem; margin: 0 0 12px; }
+.business-metrics { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+.business-metrics strong { display: block; color: #155237; font-size: 1.35rem; }
+.business-form, .business-form label { display: grid; gap: 8px; }
+.business-form input, .business-form select { min-width: 0; width: 100%; padding: 9px; border: 1px solid #cbded0; border-radius: 8px; }
+.business-form button, .business-page button { min-height: 44px; }
+.business-line { display: grid; grid-template-columns: minmax(0, 2fr) minmax(70px, 1fr); align-items: end; gap: 8px; }
+.business-order { border-top: 1px solid #dbe7dd; padding-block: 10px; }
+.business-order ul { padding-inline-start: 18px; }
+.business-table { max-width: 100%; overflow-x: auto; }
+.business-table table { width: 100%; border-collapse: collapse; }
+.business-table td, .business-table th { text-align: left; padding: 8px; border-bottom: 1px solid #e3ece5; }
+.business-status, .business-error { border-radius: 10px; padding: 12px; margin: 0; }
+.business-status { background: #e7f4e8; color: #184830; }
+.business-error { background: #fff0e9; color: #8a2b22; }

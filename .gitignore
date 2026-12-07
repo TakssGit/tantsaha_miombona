@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-pages/
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+services/api-v03/data/
+services/api-v03/data-demo/
+*.zip
+*.log
+__pycache__/

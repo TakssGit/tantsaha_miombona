@@ -1,0 +1,24 @@
+.ops-layout{display:grid;grid-template-columns:235px minmax(0,1fr);background:#f1f5f2;color:#14251b;min-height:70vh}
+.ops-layout aside{background:#123e2b;color:white;padding:24px 16px}
+.ops-layout aside nav{display:grid;gap:6px;margin:24px 0}
+.ops-layout aside a{display:block;color:white;padding:8px}
+.ops-layout button{border:0;border-radius:8px;padding:10px 14px;background:#1d6d48;color:white;cursor:pointer;font:inherit}
+.ops-layout button:disabled{opacity:.55;cursor:wait}
+.ops-layout nav button{text-align:left;background:transparent}
+.ops-layout nav button[aria-current]{background:white;color:#123e2b}
+.ops-main{padding:clamp(16px,3vw,40px)}
+.ops-main h1{font-size:2rem;margin:0 0 20px}.ops-main h2{font-size:1.1rem}
+.ops-cards,.ops-grid{display:grid;gap:14px;margin-bottom:20px}
+.ops-cards{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
+.ops-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.ops-cards article,.ops-grid article,.ops-main form,.ops-table{background:white;border-radius:14px;padding:16px;box-shadow:0 2px 10px #123e2b0b}
+.ops-cards span,.ops-cards strong{display:block}.ops-cards strong{font-size:1.4rem;margin-top:8px}
+.ops-bar{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:8px;align-items:center;margin:8px 0;font-size:.85rem}
+.ops-bar meter{width:100%}.ops-table{overflow:auto}.ops-table table{width:100%;border-collapse:collapse}
+.ops-table th,.ops-table td{padding:10px;text-align:left;border-bottom:1px solid #edf1ee}
+.ops-main form,.ops-filters{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin-bottom:20px}
+.ops-main label{display:grid;gap:5px}.ops-main input,.ops-main select{padding:8px;border:1px solid #b5c7bc;border-radius:6px;max-width:100%}
+.ops-main fieldset{border:1px solid #b5c7bc;border-radius:8px;max-height:18rem;overflow:auto}.ops-main fieldset label{margin:6px 0}
+.ops-error{color:#9e2424}.ops-print{margin-top:10px}
+@media(max-width:720px){.ops-layout{grid-template-columns:1fr}.ops-layout aside nav{display:flex;flex-wrap:wrap;margin:10px 0}.ops-layout aside a{display:inline-block}}
+@media print{body:has(.ops-layout) header,body:has(.ops-layout) footer,.ops-layout aside,.ops-main form,.ops-filters,.ops-main button{display:none!important}.ops-layout{display:block;background:white}.ops-main{padding:0}.ops-table{overflow:visible;box-shadow:none}}
