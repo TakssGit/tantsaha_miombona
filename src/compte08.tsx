@@ -79,6 +79,29 @@ function DemoAccounts({ select }: { select: (email: string, password: string) =>
   );
 }
 
+const previewProfiles = [
+  { label:'Administrateur', route:'/dashboard', destination:'Tableau de bord de démonstration' },
+  { label:'Producteur', route:'/a-propos', destination:'Présentation de la filière' },
+  { label:'Point focal', route:'/a-propos', destination:'Présentation de la filière' },
+  { label:'Transformateur', route:'/a-propos', destination:'Présentation de la filière' },
+  { label:'Distributeur', route:'/catalogue', destination:'Catalogue de démonstration' },
+  { label:'Consommateur', route:'/catalogue', destination:'Catalogue de démonstration' },
+];
+
+function PublicDemoLogin() {
+  return <Frame title="Connexion membre" intro="Aperçu public. Choisissez un profil de démonstration pour explorer la plateforme.">
+    <details className="tm-demo-accounts" open>
+      <summary>Accès de démonstration</summary>
+      <p>Navigation libre en lecture seule. Les espaces membres authentifiés et les saisies sont disponibles dans l’application locale.</p>
+      <ul>{previewProfiles.map(profile=><li key={profile.label}>
+        <Link className="btn outline" to={profile.route}>
+          <span><strong>{profile.label}</strong><br/>{profile.destination}</span>
+        </Link>
+      </li>)}</ul>
+    </details>
+  </Frame>;
+}
+
 export function V03Login({ preview = false }: { preview?: boolean } = {}) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -102,15 +125,7 @@ export function V03Login({ preview = false }: { preview?: boolean } = {}) {
     }
   }
 
-  if (preview) {
-    return <Frame title="Connexion membre" intro="Aperçu public. La connexion réelle s’effectue dans l’application locale.">
-      <div className="tm-form">
-        <label>Adresse e-mail<input type="email" disabled /></label>
-        <label>Mot de passe<input type="password" disabled /></label>
-      </div>
-      <div className="tm-actions"><Link to="/dashboard">Ouvrir le tableau de bord de démonstration</Link></div>
-    </Frame>;
-  }
+  if (preview) return <PublicDemoLogin />;
 
   return (
     <Frame title="Connexion membre" intro="Utilisez les identifiants de votre compte local.">

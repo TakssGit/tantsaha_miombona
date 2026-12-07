@@ -120,7 +120,9 @@ async function until(check) {
   await navigate(preview,'/?contact=1','.form-card');
   assert.equal(await get('document.querySelectorAll(".contact-form").length'),0);
   await send('Page.navigate',{url:preview});
-  await until(()=>get('location.hash==="#/connexion" && !!document.querySelector("input[type=password]:disabled")'));
+  await until(()=>get('location.hash==="#/connexion" && document.querySelectorAll(".tm-demo-accounts a").length===6'));
+  await get('document.querySelector(".tm-demo-accounts a").click()');
+  await until(()=>get('location.hash==="#/dashboard" && !!document.querySelector(".ops-preview-badge")'));
   const localUrl = 'http://127.0.0.1:4305';
   await send('Page.navigate',{url:localUrl+'/commerce'});
   await until(()=>get('document.querySelector(".business-page").textContent.includes("Registre des commandes")'));
